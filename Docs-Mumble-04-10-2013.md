@@ -7,7 +7,7 @@
 
 1. Sharing of responsibilities (different types of docs for different groups)
  * Engineering: API type docs
- * Marketing: Detailed guide style docs
+ * Marketing: Detailed guide style docs, specifically geared at attracting new users.
  * CSE: cookbooks/howtos
 
 2. Preferring Github issues over Trello for docs tasks
