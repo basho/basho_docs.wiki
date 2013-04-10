@@ -1,1 +1,3 @@
-Welcome to the basho_docs wiki!
+Documentation related notes:
+
+* Docs Mumble Notes
