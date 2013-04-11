@@ -48,7 +48,7 @@
 
 ### Justin Pease
 * Scheduling a class for Github basho_docs, using the hub utility
-  with Eric
+  with Eric (DONE)
 
 ### Eric Redmond
 * try-riak documentation branch: interactive console that also provides
