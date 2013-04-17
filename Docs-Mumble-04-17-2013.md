@@ -23,7 +23,7 @@
 
 #### Brian Shumate
 
-* I've reviewed Trello and migrated almost all docs cards to Github issues
+* Reviewed Trello and migrated almost all docs cards to Github issues
  - Now 52 issues in basho_docs plenty to do
 * Getting close to wrapping up a backend comparison matrix 
 * Continuing to document Riak CS client application configuration and use
