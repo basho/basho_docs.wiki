@@ -55,3 +55,13 @@ Lurking
 #### Justin Shofstall
 
 * Going to check out some the basho_docs outstanding issues
+
+#### Eric Redmond
+
+* Closed out PRs and deployed. Some PRs didn't make the cut, reasons are in the comments
+* Dev mode in docs now honors version rules (changing versions will give the same experience a user sees)
+* Changed the typographic rules a bit in the body text to ease readability:
+   * Body font is 20% larger
+   * Lines will longer stretch more than 70-80 chars
+   * Headers have larger vertical padding
+* Generally: we should start collecting information about what needs changed/added for the 1.4 release
