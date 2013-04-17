@@ -66,4 +66,4 @@ Lurking
    * Headers have larger vertical padding
 * Generally: we should start collecting information about what needs changed/added for the 1.4 release
 * Hamfisted docs technical training, didn't even cover hub. Will do a write-up instead.
-* Flying over the Atlantic, may miss next week's mumble as well
+* Flying over the Atlantic, may miss next weeks mumble as well
