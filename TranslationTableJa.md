@@ -42,3 +42,4 @@
 | replication                   | レプリケーション                |
 | namespace                     | 名前空間                        |
 | developer trial               | 開発用トライアル                |
+| Keystone                      | Keystone                     |
