@@ -8,9 +8,11 @@
 
 | English                       | Japanese                        |
 |:------------------------------|:--------------------------------|
-| Vector Clock                  | ベクタークロック                |
+| Bucket                        | バケット                         |
+| Key                           | キー                            |
+| Vector Clock                  | ベクタークロック                  |
 | Sibling                       | Sibling                         |
-| Index                         | インデックス                    |
+| Index                         | インデックス                     |
 | Hinted Handoff                | Hinted Handoff                  |
 | MapReduce                     | MapReduce                       |
 | Quorum                        | Quorum                          |
