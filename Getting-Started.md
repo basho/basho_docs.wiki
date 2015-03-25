@@ -95,7 +95,7 @@ that:
 sudo pkill -9 ruby
 ```
 
-If you find a way to fix this, you win 1 googleplex of cool points.
+If you find a way to [fix this](https://github.com/basho/basho_docs/issues/1594), you win 1 googleplex of cool points.
 
 ## Version Control
 
