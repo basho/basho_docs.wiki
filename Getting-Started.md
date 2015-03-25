@@ -96,3 +96,47 @@ sudo pkill -9 ruby
 ```
 
 If you find a way to fix this, you win 1 googleplex of cool points.
+
+## Version Control
+
+The Basho docs use [Git](http://git-scm.com/) for version control and
+[GitHub](https://github.com) for Git hosting. There is a special
+[basho_docs](https://github.com/basho/basho_docs) repo for our
+documentation. If you're unfamiliar with Git, establishing a solid
+understanding is absolutely essential. I recommend [this
+tutorial](https://www.atlassian.com/git/tutorials/) to begin with, and
+the [Pro Git](http://git-scm.com/book/en/v2) book when you feel like
+you're ready to acquire more advanced knowledge.
+
+The Basho docs use a [branched
+workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow).
+This means that the `master` branch is deemed most up to date at any
+given point in time. All changes to `master` should be made via [pull
+request](https://help.github.com/articles/using-pull-requests/).
+
+A branched workflow goes something like this. You need to add some new
+documentation (or fix existing documentation), so you go to the `master`
+branch:
+
+```bash
+git checkout master
+```
+
+Once there, you need to create a new branch for your work. This would
+create a branch called `fix_aae_docs`:
+
+```bash
+git checkout -b fix_aae_docs
+```
+
+We don't have a strict naming scheme for branches in the Basho docs, but
+it may be a good idea to provide as much information as possible, for
+the sake of discoverability. When in doubt, create a branch name that
+includes whether the branch is for a bug fix or a new feature, your
+initials, and a short descriptor. Here's an example:
+
+```bash
+git checkout -b bugs/lp/fix-ruby-syntax
+```
+
+Once your commit is complete, you can submit a pull request on Github.
