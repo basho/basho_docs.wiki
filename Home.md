@@ -1,4 +1,4 @@
-Documentation-related notes go here.
-
-* [[Docs Mumble Notes|Docs-Mumble-Notes]]
-* [[Translation Table (Japanese)|Translation-Table-(Japanese)]]
+* [[Getting Started]]
+* [[Anatomy of the Docs]]
+* [[Markdown Crash Course & Standards]]
+* [[What Should I Contribute?]]
